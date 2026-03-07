@@ -10,7 +10,7 @@ public class BaseTest {
     BrowserFactory browserFactory = new BrowserFactory();
 
      public final String url = "https://ndosisimplifiedautomation.vercel.app/";
-     public final String browserChoice = "chrome";
+     public final String browserChoice = "edge";
 
      public final WebDriver driver = browserFactory.startBrowser(browserChoice, url);
      public LoginPage loginPage = PageFactory.initElements(driver, LoginPage.class);

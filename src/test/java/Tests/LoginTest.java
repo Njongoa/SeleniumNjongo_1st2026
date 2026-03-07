@@ -25,4 +25,17 @@ public class LoginTest extends BaseTest {
     public void clickLearningMaterialButtonTest() {
         landingPage.clickLearningMaterialButton();
     }
+    @Test(dependsOnMethods = "clickLearningMaterialButtonTest")
+    public void clickWebAutomationBasicFormTest() {
+        landingPage.clickWebAutomationBasicForm();
+
+    }
+    @Test(dependsOnMethods = "clickWebAutomationBasicFormTest")
+    public void enterNameTest() {
+        landingPage.EnterName("Aphiwe");
+    }
+    @Test(dependsOnMethods = "enterNameTest")
+    public void enterEmailTest() {
+        landingPage.EnterEmail("njongo18@gmail.com");
+    }
 }
