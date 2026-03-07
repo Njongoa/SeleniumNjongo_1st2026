@@ -11,12 +11,12 @@ public class LoginTest extends BaseTest {
 
         loginPage.clickLoginButton();
         Thread.sleep(2000);
-        loginPage.enterEmailAddress("breakathi@gmail.com");
+        loginPage.enterEmailAddress("njongo18@gmail.com");
         loginPage.enterPassword("@12345678");
         Thread.sleep(2000);
         loginPage.clickSubmitButton();
         Thread.sleep(3000);
-        loginPage.verifyLoginSuccess("Welcome back, Athenkosi! \uD83D\uDC4B");
+        loginPage.verifyLoginSuccess("Welcome back, Ap! \uD83D\uDC4B");
         Thread.sleep(3000);
     }
 }
