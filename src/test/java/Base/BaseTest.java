@@ -1,5 +1,6 @@
 package Base;
 
+import Pages.LandingPage;
 import Pages.LoginPage;
 import Utilities.BrowserFactory;
 import org.openqa.selenium.WebDriver;
@@ -13,4 +14,5 @@ public class BaseTest {
 
      public final WebDriver driver = browserFactory.startBrowser(browserChoice, url);
      public LoginPage loginPage = PageFactory.initElements(driver, LoginPage.class);
+     public LandingPage landingPage = PageFactory.initElements(driver, LandingPage.class);
 }

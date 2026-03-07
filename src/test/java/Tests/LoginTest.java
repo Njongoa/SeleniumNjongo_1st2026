@@ -7,16 +7,22 @@ public class LoginTest extends BaseTest {
 
 
     @Test
-    public void loginWithValidDetails() throws InterruptedException {
+    public void loginWithValidDetails() {
 
         loginPage.clickLoginButton();
-        Thread.sleep(2000);
         loginPage.enterEmailAddress("njongo18@gmail.com");
         loginPage.enterPassword("@12345678");
-        Thread.sleep(2000);
         loginPage.clickSubmitButton();
-        Thread.sleep(3000);
         loginPage.verifyLoginSuccess("Welcome back, Ap! \uD83D\uDC4B");
-        Thread.sleep(3000);
+    }
+
+    @Test(dependsOnMethods = "loginWithValidDetails")
+    public void clickLearnButtonTest() {
+        landingPage.clickLearnButton();
+    }
+
+    @Test(dependsOnMethods = "clickLearnButtonTest")
+    public void clickLearningMaterialButtonTest() {
+        landingPage.clickLearningMaterialButton();
     }
 }
